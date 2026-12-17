@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from 'react'
 import axios from 'axios'
+import { API_BASE_URL } from './config'
 const Getdata = () => {
 
     const[data,setData]=useState([])
 
     useEffect(()=>{
-    axios.get("http://localhost:5000/whether")
+    axios.get(`${API_BASE_URL}/whether`)
     .then((res)=>console.log(res.value))
   },[])
 

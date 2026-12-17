@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import axios from "axios";
+import { API_BASE_URL } from "./config";
 import { useState } from "react";
 import{BrowserRouter as Router,Route,Routes, Link} from 'react-router' 
 import { Button } from "@mui/material";
@@ -10,7 +11,7 @@ import OrderTimeline from "./OrderTimeline";
  const[om,setOm]=useState({name:'',device:'',OrderId:''})
 
    useEffect(()=>{
-    axios.get('http://localhost:5000/pr')
+    axios.get(`${API_BASE_URL}/pr`)
     .then(res=>setOm(res.data))
     .catch((err)=>{
       console.log(err.message)
@@ -19,7 +20,7 @@ import OrderTimeline from "./OrderTimeline";
    },[])
    const handle=(e)=>{
          setOm({...om,[e.target.name]:e.target.value})
-      axios.post('http://localhost:5000/pr',om)    
+      axios.post(`${API_BASE_URL}/pr`,om)    
     }
 
    

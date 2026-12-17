@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from 'react'
 import axios from 'axios'
+import { API_BASE_URL } from './config'
 
 const MongoData = () => {
     const[name,setName]=useState({name:'',email:'',pass:"",stud_id:""})
     const[num,setNum]=useState({age:'',no:'',otp:""})
     const [userData,setUserData]=useState([])
    useEffect(()=>{
-    axios.get('http://localhost:5000/add')
+    axios.get(`${API_BASE_URL}/add`)
     .then(res=>setUserData(res.data))
     .catch((err)=>{
       console.log(err.message)
@@ -39,7 +40,7 @@ const MongoData = () => {
 
     const addItems= ()=>{
          const setMerge=[name,num]
-         axios.post('http://localhost:5000/add',setMerge)
+         axios.post(`${API_BASE_URL}/add`,setMerge)
         console.log(name)
         
     }

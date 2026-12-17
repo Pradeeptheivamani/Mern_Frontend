@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import axios from "axios";
+import { API_BASE_URL } from "./config";
 
 const Adder = () => {
     const [formData, setFormData] = useState({
@@ -16,7 +17,7 @@ const Adder = () => {
     const Change = (e) => {
        
 
-        axios.post("http://localhost:5000/addProduct", formData)
+        axios.post(`${API_BASE_URL}/addProduct`, formData)
            
                 setFormData({
                     name: "",

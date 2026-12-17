@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
    import axios from 'axios'
+   import { API_BASE_URL } from "./config";
 const DataSharing=()=>{
     //const[name,setName]=useState(sessionStorage.getItem("name"||  ""))
     
@@ -20,10 +21,10 @@ const [storage,setStorage]=useState({
 
 
 const PostData=()=>{
-    axios.put(`http://localhost:5000/addProduct/${storage.name}`,storage)
+    axios.put(`${API_BASE_URL}/addProduct/${storage.name}`,storage)
 }
 useEffect(()=>{
-        axios.get('http://localhost:5000/addProduct')
+        axios.get(`${API_BASE_URL}/addProduct`)
    .then(res=>console.log(res.data))     
 },[])
     return(

@@ -3,6 +3,7 @@ import"./Register.css";
 import { Button } from "@mui/material";
 import { useState } from "react";
 import axios from "axios";
+import { API_BASE_URL } from "./config";
 
 const Register=()=>{
    const[name,setName]=useState({name:'',email:'',fathername:"",mothername:"",course:"",mobilenumber:"",address:"",bloodgroup:"",gender:""})
@@ -12,7 +13,7 @@ const Register=()=>{
       }
   
       const addItems= ()=>{
-           axios.post('http://localhost:5000/add',name)
+           axios.post(`${API_BASE_URL}/add`,name)
           console.log(name)
           
       }

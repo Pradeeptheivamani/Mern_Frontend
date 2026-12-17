@@ -1,6 +1,7 @@
 
 import React, { useEffect, useState } from "react";
 import axios from "axios";
+import { API_BASE_URL } from "./config";
 import "./Order.css";
 import OrderTimeline from "./OrderTimeline";
 
@@ -28,7 +29,7 @@ const Order = () => {
     let isMounted = true;
 
     axios
-      .get("http://localhost:5000/addProduct")
+      .get(`${API_BASE_URL}/addProduct`)
       .then((res) => {
         if (!isMounted) return;
         const orders = Array.isArray(res.data) ? res.data : [];
