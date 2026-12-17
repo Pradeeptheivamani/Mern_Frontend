@@ -19,7 +19,7 @@ const MongoData = () => {
 
 
    const checkLogin =()=>{
-    if(userData[0].pass==1234){
+    if(String(userData[0]?.pass) === "1234"){
       console.log("Success")
    }
    else{
@@ -38,6 +38,7 @@ const MongoData = () => {
     
 
 
+    // eslint-disable-next-line no-unused-vars
     const addItems= ()=>{
          const setMerge=[name,num]
          axios.post(`${API_BASE_URL}/add`,setMerge)

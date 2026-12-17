@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+// import logo from './logo.svg';
 import './App.css';
 //import axios from 'axios'
 //import Header from './Header.js'
@@ -53,14 +53,14 @@ import './App.css';
 //import StudentList from './StudentList'
 //import StudentCard from './StudentCard'
 import Order from './Order.js'
-import Register from './Register.js';
+// import Register from './Register.js';
 // import axios from 'axios'
-import MongoData from './MongoData'
-import Enter from './DataSharing.js';
-import DataSharing from './DataSharing.js';
+// import MongoData from './MongoData'
+// import Enter from './DataSharing.js';
+// import DataSharing from './DataSharing.js';
 // import { useState, useEffect } from 'react';
-import ProductAdd from './ProductAdd.js';
-import { BrowserRouter as Router, Route, Routes, Link, BrowserRouter } from 'react-router'
+// import ProductAdd from './ProductAdd.js';
+import { Route, Routes, Link } from 'react-router'
 import Adder from './Adder.js';
 //import OrderTimeline from './OrderTimeline.jsx';
 

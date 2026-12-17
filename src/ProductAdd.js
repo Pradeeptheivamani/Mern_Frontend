@@ -2,10 +2,10 @@ import React, { useEffect } from "react";
 import axios from "axios";
 import { API_BASE_URL } from "./config";
 import { useState } from "react";
-import{BrowserRouter as Router,Route,Routes, Link} from 'react-router' 
+// import{BrowserRouter as Router,Route,Routes, Link} from 'react-router' 
 import { Button } from "@mui/material";
-import Order from "./Order";
-import OrderTimeline from "./OrderTimeline";
+// import Order from "./Order";
+// import OrderTimeline from "./OrderTimeline";
  const ProductAdd =()=>{
 
  const[om,setOm]=useState({name:'',device:'',OrderId:''})
@@ -18,6 +18,7 @@ import OrderTimeline from "./OrderTimeline";
       
     })
    },[])
+   // eslint-disable-next-line no-unused-vars
    const handle=(e)=>{
          setOm({...om,[e.target.name]:e.target.value})
       axios.post(`${API_BASE_URL}/pr`,om)    
