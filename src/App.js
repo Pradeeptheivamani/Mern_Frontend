@@ -50,26 +50,46 @@ import './App.css';
 // import EmployeePage from './EmployeePage'
 // import EmployeeCard from './EmployeeCard'
 // import EmployeeSkills from './EmployeeSkills'
-import StudentList from './StudentList'
-import StudentCard from './StudentCard'
-import axios from 'axios'
-import { useState, useEffect } from 'react';
+//import StudentList from './StudentList'
+//import StudentCard from './StudentCard'
+import Order from './Order.js'
+import Register from './Register.js';
+// import axios from 'axios'
+import MongoData from './MongoData'
+import Enter from './DataSharing.js';
+import DataSharing from './DataSharing.js';
+// import { useState, useEffect } from 'react';
+import ProductAdd from './ProductAdd.js';
+import { BrowserRouter as Router, Route, Routes, Link, BrowserRouter } from 'react-router'
+import Adder from './Adder.js';
+//import OrderTimeline from './OrderTimeline.jsx';
+
+import UserPage from './UserPage.js';
 function App() {
-  const [data, setData] = useState([]);
-useEffect(() => {
-    axios.get('https://jsonplaceholder.typicode.com/users')
-        .then((res) => {
-            setData(res.data);
-        })
-}, []);
+  //   const [data, setData] = useState([]);
+  // useEffect(() => {
+  //     axios.get('https://jsonplaceholder.typicode.com/users')
+  //         .then((res) => {
+  //             setData(res.data);
+  //         })
+  // }, []);
 
 
-  
+
 
   return (
     <div>
-        <StudentList student={data}/>
-      
+      <nav>
+        <Link to="/">Home</Link> | <Link to="/order">Order</Link> || <Link to="/user">User</Link>
+      </nav>
+
+      <Routes>
+        <Route path="/" element={<Adder />} />
+        <Route path="/order" element={<Order />} />
+
+        <Route path="/user" element={<UserPage />} />
+      </Routes>
+
     </div>
   );
 }

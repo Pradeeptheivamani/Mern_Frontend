@@ -1,0 +1,80 @@
+.over * {
+  box-sizing: border-box;
+}
+
+.over {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTozNDljZDVlZWY2YmY2ZjQwOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAyZWU4ZDAwMzM2ODowMDA2NjI5NTAzNWZlNTdmEAIYASIKaW1hZ2UvanBlZw==');
+  background-size: 100%;
+}
+
+.temp {
+  min-height: 100vh;
+  width: 100%;
+  padding: 32px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.temp h1 {
+  margin: 0;
+  color: #000000;
+  text-align: center;
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.temp h4 {
+  margin: 0 0 8px;
+  color: #020406;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.Box {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 450px;
+  padding: 28px 24px;
+  background-color: rgba(85, 85, 87, 0.92);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.Box br {
+  display: none;
+}
+
+.Box input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  background-color: #ffffff;
+  border: 2px solid #d3d8df;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #1e293b;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.Box input::placeholder {
+  color: #64748b;
+}
+
+.Box input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
